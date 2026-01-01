@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Flask/title>
+</head>
+<body>
+
+<h2>Form Login</h2>
+
+<form method="POST" action="/login">
+    <input type="text" name="username" placeholder="username" required><br><br>
+    <input type="password" name="password" placeholder="password" required><br><br>
+    <input type="submit">Login</button>
+</form>
+
+{% if pesan %}
+    <p>{{ pesan }}</p>
+{% endif %}
+</body>
+</html>
+   
